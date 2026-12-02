@@ -1,4 +1,11 @@
-# Engine RUL Prediction (NASA C-MAPSS)
+---
+title: Engine RUL Predictor
+emoji: ✈️
+colorFrom: blue
+colorTo: green
+sdk: docker
+app_port: 7860
+---
 # Engine RUL Prediction (NASA C-MAPSS)
 
 Predicts Remaining Useful Life (RUL) of turbofan engines from sensor data,

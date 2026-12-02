@@ -4,4 +4,7 @@ mlruns/
 __pycache__/
 .ipynb_checkpoints/
 *.pklmlflow.db
-Add-Content .gitignore "optuna.db"
+Add-Content .gitignore "optuna.db"!src/model.pkl
+!src/scaler.pkl
+!src/model.pkl
+!src/scaler.pkl
