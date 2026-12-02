@@ -1,0 +1,5 @@
+model,test_rmse,test_nasa_score
+linear_regression,15.67,365.7
+random_forest,13.26,262.6
+xgboost,13.31,257.3
+lightgbm,13.52,275.4

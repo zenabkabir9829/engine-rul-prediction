@@ -3,4 +3,4 @@ data/
 mlruns/
 __pycache__/
 .ipynb_checkpoints/
-*.pkl
+*.pklmlflow.db
